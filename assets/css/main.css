@@ -2,6 +2,22 @@
     box-sizing: border-box;
 }
 
+a:link {
+    color: black;
+}
+a:visited {
+    color: purple;
+}
+a:hover {
+    color: blue;
+    text-decoration: underline solid 3px;
+}
+a:active {
+    color: blue;
+    text-decoration: underline solid 3px;
+}
+
+
 html {
     font-size: 80%;
 }
@@ -28,7 +44,7 @@ header#banner a {
 }
 
 header#banner a:hover {
-    text-decoration: underline;
+    text-decoration: underline solid 3px;
 }
 
 header#banner h2 {
@@ -119,11 +135,13 @@ main#content ul#posts li a {
 }
 
 main#content ul#posts li a:hover {
-    color: #369aff;
+    color: blue;
+    text-decoration: underline solid 3px;
 }
 
 main#content ul#posts li a:hover small {
-    color: inherit;
+    color: blue;
+    text-decoration: underline solid 3px;
 }
 
 /* single.html styles */
