@@ -6,14 +6,14 @@ a:link {
     color: black;
 }
 a:visited {
-    color: purple;
+    color: black;
 }
 a:hover {
-    color: blue;
+    color: black;
     text-decoration: underline solid 3px;
 }
 a:active {
-    color: blue;
+    color: black;
     text-decoration: underline solid 3px;
 }
 
@@ -135,12 +135,12 @@ main#content ul#posts li a {
 }
 
 main#content ul#posts li a:hover {
-    color: blue;
+    color: black;
     text-decoration: underline solid 3px;
 }
 
 main#content ul#posts li a:hover small {
-    color: blue;
+    color: black;
     text-decoration: underline solid 3px;
 }
 
